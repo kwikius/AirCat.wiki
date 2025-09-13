@@ -3,6 +3,7 @@
 This page defines the variables used in the **AirCat** project.  
 Each entry includes the **name**, **units**, and a short description.  
 All names follow **camelCase**, starting with lowercase, and suffixes indicate **units**.  
+angles are expressed in signed angles (usually in degrees)
 
 ## Conventions
 
