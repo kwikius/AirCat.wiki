@@ -39,9 +39,9 @@ Body frame :
 | Variable name                   | Units   | Perspective (Frame)  | Description |
 |---------------------------------|---------|---------------|-------------|
 | `apparentWindSpeed_mps`        | m/s       | body | Apparent wind speed measured in plane of onboard anemometer, assumed to be in boats z axis. |
-| `apparentWindAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured by wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
-| `trueWindSpeed_mps`            | m/s       | world | True wind sped estimate. |
-| `trueWindAngle_deg`            | deg       | world | True wind angle estimate.|
+| `apparentWindAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
+| `trueWindSpeed_mps`            | m/s       | world | True wind speed estimate. |
+| `trueWindAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
 | `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to centerline. Positive = to starboard. |
 | `mainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on wind |
 
@@ -49,13 +49,13 @@ Body frame :
 
 ## Boat Motion Variables
 
-| Variable name                 | Units      | Description |
-|-------------------------------|------------|-------------|
-| `boatSpeed_mps`              | m/s        | Boat speed relative to water (from GPS or paddlewheel). |
-| `boatAccelX_mps2`            | m/s²       | Forward acceleration of the boat (body frame X). |
-| `boatAccelY_mps2`            | m/s²       | Lateral acceleration (body frame Y). |
-| `heelMomentEstimate_Nm`      | Nm         | Estimated heel (overturning) moment acting on the boat. |
-| `rollMOI_kgm2`               | kg·m²      | Roll moment of inertia of the boat (constant, from physical model). |
+| Variable name                 | Units     | Frame | Description |
+|-------------------------------|-----------|-------|-------------|
+| `boatSpeed_mps`              | m/s        | body | Boat speed relative to water (from GPS or paddlewheel). |
+| `boatAccelX_mps2`            | m/s²       | body | Forward acceleration of the boat ( body frame X) . |
+| `boatAccelY_mps2`            | m/s²       | body | Lateral acceleration (body frame Y). |
+| `heelMomentEstimate_Nm`      | Nm         | body | Estimated heel (overturning) moment acting on the boat. |
+| `rollMOI_kgm2`               | kg·m²      | body | Roll moment of inertia of the boat (constant, from physical model). |
 
 ---
 
