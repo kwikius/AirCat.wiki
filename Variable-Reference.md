@@ -43,7 +43,7 @@ Body frame :
 | `trueWindSpeed_mps`            | m/s       | world | True wind speed estimate. |
 | `trueWindAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
 | `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to centerline. Positive = to starboard. |
-| `mainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on wind |
+| `absMainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on wind |
 
 ---
 
@@ -51,10 +51,10 @@ Body frame :
 
 | Variable name                 | Units     | Frame | Description |
 |-------------------------------|-----------|-------|-------------|
-| `boatSpeed_mps`              | m/s        | body | Boat speed relative to water (from GPS or paddlewheel). |
-| `boatAccelX_mps2`            | m/s²       | body | Forward acceleration of the boat ( body frame X) . |
+| `boatSpeed_mps`              | m/s        | body | Boat speed relative to water . |
+| `boatAccelX_mps2`            | m/s²       | body | Forward acceleration of the boat  X axis) . |
 | `boatAccelY_mps2`            | m/s²       | body | Lateral acceleration (body frame Y). |
-| `heelMomentEstimate_Nm`      | Nm         | body | Estimated heel (overturning) moment acting on the boat. |
+| `rollMomentEstimate_Nm`      | Nm         | body | Estimated roll ( heel,overturning) moment acting on the boat around X axis |
 | `rollMOI_kgm2`               | kg·m²      | body | Roll moment of inertia of the boat (constant, from physical model). |
 
 ---
@@ -65,7 +65,7 @@ Body frame :
 |--------------------------------|------------|-------------|
 | `sampleTime_sec`              | s          | Time step for control loop. |
 | `rollAngleSetpoint_deg`       | deg        | Desired roll angle (often 0° for level). |
-| `heelMomentSetpoint_Nm`       | Nm         | Desired heel moment (controller tries to maintain). |
+| `rollMomentSetpoint_Nm`       | Nm         | Desired roll moment (controller tries to maintain). |
 | `controllerGain_P`            | —          | Proportional gain for control loop. |
 | `controllerGain_I`            | —          | Integral gain for control loop. |
 | `controllerGain_D`            | —          | Derivative gain for control loop. |
