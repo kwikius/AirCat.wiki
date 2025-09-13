@@ -56,6 +56,7 @@ Body frame :
 | `sailArea_m2`                  | m^2 |   n/a | the sail area of the vessel |
 |  `boatMass_kg`                   | kg |  n/a  | the boat mass in kg |
 |  `boatBeam_m`                   | kg |  n/a  | the boat beam in m. Only really applicable for a cat |
+| `sailVerticalCofE_m`            | m |  body | the height of the sail center of effort relative to some nominal point the boat pivots around when heeling |
 ---
 
 ## Boat Motion Variables
