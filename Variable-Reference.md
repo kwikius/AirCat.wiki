@@ -6,10 +6,26 @@ All names follow **camelCase**, starting with lowercase, and suffixes indicate *
 
 ## Conventions
 
+World frame North East Down (NED):
+
++X = North
+
++Y = East
+
++Z = Down
+
+Body frame :
+
++X = forward (toward bow)
+
++Y = to the right (starboard)
+
++Z = down (toward keel)
+
 
 ## Core State Variables
 
-| Variable name                | Units      | Perspective | Description |
+| Variable name                | Units      | Perspective (Frame) | Description |
 |-------------------------------|------------|-------------|------------|
 | `rollAngle_deg`              | deg        | body, helm looking forward along X | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
 | `rollRate_dps`               | deg/s      | body, helm looking forward along | Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
@@ -20,14 +36,15 @@ All names follow **camelCase**, starting with lowercase, and suffixes indicate *
 
 ## Wind & Sail Variables
 
-| Variable name                   | Units      | Description |
-|---------------------------------|------------|-------------|
-| `apparentWindSpeed_mps`        | m/s        | Apparent wind speed measured by onboard anemometer. |
-| `apparentWindAngle_deg`        | deg        | Apparent wind angle relative to boat centerline. Positive = wind from starboard. |
-| `trueWindSpeed_mps`            | m/s        | True wind speed estimate (optional, derived from GPS). |
-| `trueWindAngle_deg`            | deg        | True wind angle relative to boat centerline (optional). |
-| `sailAngle_deg`                | deg        | Measured angle of sail relative to centerline. Positive = to starboard. |
-| `mainsheetAngleCommand_deg`    | deg        | Desired sail angle commanded by controller. Positive = to starboard. |
+| Variable name                   | Units   | Perspective (Frame)  | Description |
+|---------------------------------|---------|---------------|-------------|
+| `apparentWindSpeed_mps`        | m/s       | body | Apparent wind speed measured by onboard anemometer. |
+| `apparentWindAngle_deg`        | deg       | | Apparent wind angle relative to boat centerline.
+   0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
+| `trueWindSpeed_mps`            | m/s       | | True wind speed estimate (optional, derived from GPS). |
+| `trueWindAngle_deg`            | deg       | | True wind angle relative to boat centerline (optional). |
+| `sailAngle_deg`                | deg       | | Measured angle of sail relative to centerline. Positive = to starboard. |
+| `mainsheetAngleCommand_deg`    | deg       | | Desired sail angle commanded by controller. Positive = to starboard. |
 
 ---
 
