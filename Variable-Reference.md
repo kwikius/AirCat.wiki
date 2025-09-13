@@ -54,8 +54,8 @@ Body frame :
 | `absSailAOA_deg`               | deg       | rig | absolute value of sail angle of attack|
 | `absMainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on how wind is blowing on sail|
 | `sailArea_m2`                  | m^2 |   n/a | the sail area of the vessel |
-|  boatMass_kg                   | kg |  n/a  | the boat mass in kg |
-|  boatBeam_m                   | kg |  n/a  | the boat beam in m. Only really applicable for a cat |
+|  `boatMass_kg`                   | kg |  n/a  | the boat mass in kg |
+|  `boatBeam_m`                   | kg |  n/a  | the boat beam in m. Only really applicable for a cat |
 ---
 
 ## Boat Motion Variables
