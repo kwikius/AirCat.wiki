@@ -39,6 +39,7 @@ Body frame :
 | Variable name   | Units      |
 |-----------------|------------|
 | `airDensity_kgpm3` | kg/m3 |
+| `gravityAccel_mps2` | m/s2 |
 ---
 
 ## Wind & Sail Variables
