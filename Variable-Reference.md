@@ -6,12 +6,21 @@ All names follow **camelCase**, starting with lowercase, and suffixes indicate *
 
 ## Conventions
 
+# Sign Conventions
+
+The following diagrams define the **positive directions** for angles and rates used in AirCat.  
+All are referenced from the **helmsman’s point of view** (looking forward from the stern).
+
 - **Angles (deg)**  
   - Positive angles follow the **right-hand rule**:  
     - Roll: starboard hull down → positive, port hull down → negative.  
     - Apparent wind: bow = 0°, starboard side = positive, port side = negative.  
     - Sail: 0° = sail aligned with boat centerline; positive = to starboard, negative = to port.  
   - Angles are in **degrees**, not radians.  
+
+---
+
+## Roll Angle (heel)
 
 - **Rates**  
   - Expressed in **deg/s** (dps).  
@@ -25,12 +34,12 @@ All names follow **camelCase**, starting with lowercase, and suffixes indicate *
 
 ## Core State Variables
 
-| Variable name                | Units      | Description |
-|-------------------------------|------------|-------------|
-| `rollAngle_deg`              | deg        | Boat roll angle. Positive = starboard hull down, negative = port hull down. |
-| `rollRate_dps`               | deg/s      | Time derivative of roll angle. Positive = rolling toward starboard hull down. |
-| `yawAngle_deg`               | deg        | Boat yaw/heading angle relative to a reference (usually North or course). |
-| `yawRate_dps`                | deg/s      | Yaw rate from gyro. Positive = turning to starboard. |
+| Variable name                | Units      | Perspective | Description |
+|-------------------------------|------------|-------------|------------|
+| `rollAngle_deg`              | deg        | body, helm looking forward along X | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
+| `rollRate_dps`               | deg/s      | body, helm looking forward along | Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
+| `yawAngle_deg`               | deg        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 deg. Heading East is 90 deg |
+| `yawRate_dps`                | deg/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
 
 ---
 
