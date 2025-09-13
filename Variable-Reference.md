@@ -6,31 +6,6 @@ All names follow **camelCase**, starting with lowercase, and suffixes indicate *
 
 ## Conventions
 
-# Sign Conventions
-
-The following diagrams define the **positive directions** for angles and rates used in AirCat.  
-All are referenced from the **helmsman’s point of view** (looking forward from the stern).
-
-- **Angles (deg)**  
-  - Positive angles follow the **right-hand rule**:  
-    - Roll: starboard hull down → positive, port hull down → negative.  
-    - Apparent wind: bow = 0°, starboard side = positive, port side = negative.  
-    - Sail: 0° = sail aligned with boat centerline; positive = to starboard, negative = to port.  
-  - Angles are in **degrees**, not radians.  
-
----
-
-## Roll Angle (heel)
-
-- **Rates**  
-  - Expressed in **deg/s** (dps).  
-  - Sign convention matches the corresponding angle.
-
-- **Commands vs Measurements**  
-  - Measured values (from sensors) have descriptive names.  
-  - Control commands (from algorithm) use a `Command` suffix.
-
----
 
 ## Core State Variables
 
