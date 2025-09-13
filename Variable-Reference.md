@@ -41,10 +41,11 @@ Body frame :
 |---------------------------------|---------|---------------|-------------|
 | `apparentWindSpeed_mps`        | m/s       | body | Apparent wind speed measured in plane of onboard anemometer, assumed to be in boats z axis. |
 | `apparentWindAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
+| `apparentWindVelocityVector_mps`| m/s |  body | apparent wind in 3d vector form |
 | `trueWindSpeed_mps`            | m/s       | world | True wind speed estimate. |
 | `trueWindAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
 | `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = to starboard. |
-| `absSailAngle_deg`             | deg       | body | Vbsolute value of sailAngle_deg|
+| `absSailAngle_deg`             | deg       | body | Absolute value of sailAngle_deg|
 | `sailAngleMin_deg`             | deg       | body | constant. the minimum allowed absSailAngle_deg, always >= 0 deg|
 | `sailAngleMax_deg`             | deg       | body | constant. the maximum allowed absSailAngle_deg, always <= 90 deg|
 | `sailAOA_deg`                  | deg       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
@@ -62,8 +63,9 @@ Body frame :
 | `boatSpeed_mps`              | m/s        | body | Boat speed relative to water . |
 | `boatAccelX_mps2`            | m/s²       | body | Forward acceleration of the boat  X axis) . |
 | `boatAccelY_mps2`            | m/s²       | body | Lateral acceleration (body frame Y). |
-| `rollMomentEstimate_Nm`      | Nm         | body | Estimated roll ( heel,overturning) moment acting on the boat around X axis |
-| `rollMOI_kgm2`               | kg·m²      | body | Roll moment of inertia of the boat (constant, from physical model). |
+| `rollOverturningMomentEstimate_Nm`  | Nm  | body | Estimated roll overturning moment acting on the boat around X axis |
+| `rollRightingMomentEstimate_Nm`     | Nm  | body | Estimated roll righting moment acting on the boat around X axis |
+| `rollMOI_kgm2`                      | kg·m² | body | Roll moment of inertia of the boat (constant, from physical model). |
 
 ---
 
@@ -71,7 +73,7 @@ Body frame :
 
 | Variable name                  | Units      | Description |
 |--------------------------------|------------|-------------|
-| `sampleTime_sec`              | s          | Time step for control loop. |
+| `timeStep_sec`              | s          | Time step for control loop. |
 | `rollAngleSetpoint_deg`       | deg        | Desired roll angle (often 0° for level). |
 | `rollMomentSetpoint_Nm`       | Nm         | Desired roll moment (controller tries to maintain). |
 | `controllerGain_P`            | —          | Proportional gain for control loop. |
