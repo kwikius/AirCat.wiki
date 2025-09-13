@@ -46,9 +46,9 @@ Body frame :
 | `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = to starboard. |
 | `absSailAngle_deg`             | deg       | body | Vbsolute value of sailAngle_deg|
 | `sailAngleMin_deg`             | deg       | body | constant. the minimum allowed absSailAngle_deg, always >= 0 deg|
-| `sailAngleMin_deg`             | deg       | body | constant. the maximum allowed absSailAngle_deg, always <= 90 deg|
+| `sailAngleMax_deg`             | deg       | body | constant. the maximum allowed absSailAngle_deg, always <= 90 deg|
 | `sailAOA_deg`                  | deg       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
-| `absTargetHeelAngle_deg`       | deg       | body | constant. The ideal angle of heel , if there is enough potential rollMoment to 'fly a hull'|
+| `absTargetHeelAngle_deg`       | deg       | body | constant. The ideal angle of heel , if there is enough potential rollMoment from wind to 'fly a hull'|
 | `absSailAOA_deg`               | deg       | rig | absolute value of sail angle of attack|
 | `absMainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on how wind is blowing on sail|
 
