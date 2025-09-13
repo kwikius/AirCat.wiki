@@ -42,8 +42,10 @@ Body frame :
 | `apparentWindAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
 | `trueWindSpeed_mps`            | m/s       | world | True wind speed estimate. |
 | `trueWindAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
-| `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to centerline. Positive = to starboard. |
-| `absMainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on wind |
+| `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = to starboard. |
+| `sailAOA_deg`                  | deg       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
+| `absSailAOA_deg`               | deg       | rig | absolute value of sail angle of attack|
+| `absMainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on how wind is blowing on sail|
 
 ---
 
