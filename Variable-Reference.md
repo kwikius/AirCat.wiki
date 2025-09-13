@@ -38,8 +38,8 @@ Body frame :
 
 | Variable name                   | Units   | Perspective (Frame)  | Description |
 |---------------------------------|---------|---------------|-------------|
-| `apparentWindSpeed_mps`        | m/s       | body | Apparent wind speed measured by onboard anemometer. |
-| `apparentWindAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline.
+| `apparentWindSpeed_mps`        | m/s       | body | Apparent wind speed measured in plane of onboard anemometer, assumed to be in boats z axis. |
+| `apparentWindAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured by wind vane, assumed to be in boats z axis.
    0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
 | `trueWindSpeed_mps`            | m/s       | | True wind speed estimate. |
 | `trueWindAngle_deg`            | deg       | | True wind angle relative to boat centerline estimate. |
