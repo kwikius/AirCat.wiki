@@ -24,7 +24,7 @@ Body frame :
 +Z = down (toward keel)
 
 
-## Core State Variables
+## Core State Variables when requiring to represent physical quantities using floating point
 
 | Variable name                | Units      | Perspective (Frame) | Description |
 |-------------------------------|------------|-------------|------------|
