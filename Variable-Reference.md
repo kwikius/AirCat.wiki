@@ -51,18 +51,28 @@ Body frame :
 |---------------------------------|---------|---------------|-------------|
 | `apparentWindSpeed_m_per_s`        | m/s       | body | Apparent wind speed measured in plane of onboard anemometer, assumed to be in boats z axis. |
 | `apparentWindFromAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
+| `apparentWindFromAngle_rad`        | rad       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 rad is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
 | `apparentWindVelocityVector_m_per_s`| m/s |  body | apparent wind in 3d vector form |
 | `trueWindSpeed_m_per_s`            | m/s       | world | True wind speed estimate. |
 | `trueWindFromAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
+| `trueWindFromAngle_rad`            | rad       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
 | `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = boom to starboard. |
+| `sailAngle_rad`                | rad       | body | Estimated angle of sail relative to boat centerline. Positive = boom to starboard. |
 | `absSailAngle_deg`             | deg       | body | Absolute value of sailAngle_deg|
 | `absSailAngleMin_deg`             | deg       | body | constant. the minimum allowed absSailAngle_deg, always >= 0 deg|
+| `absSailAngleMin_rad`             | rad       | body | constant. the minimum allowed absSailAngle_deg, always >= 0 rad|
 | `absSailAngleMax_deg`             | deg       | body | constant. the maximum allowed absSailAngle_deg, always <= 90 deg|
+| `absSailAngleMax_rad`             | rad       | body | constant. the maximum allowed absSailAngle_deg, always <= pi/2 rad|
 | `sailAOA_deg`                  | deg       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
+| `sailAOA_rad`                  | rad       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
 | `targetHeelAngle_deg`       | deg       | body | constant. The ideal angle of heel , if there is enough potential rollMoment from wind to 'fly a hull'|
+| `targetHeelAngle_rad`       | rad       | body | constant. The ideal angle of heel , if there is enough potential rollMoment from wind to 'fly a hull'|
 | `absTargetHeelAngle_deg`       | deg       | body |  The absolute value of targetHeelAngle_deg|
+| `absTargetHeelAngle_rad`       | deg       | body |  The absolute value of targetHeelAngle_rad|
 | `absSailAOA_deg`               | deg       | rig | absolute value of sail angle of attack|
+| `absSailAOA_rad`               | rad       | rig | absolute value of sail angle of attack|
 | `absMainsheetAngleCommand_deg`    | deg       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on how wind is blowing on sail|
+| `absMainsheetAngleCommand_rad`    | rad       | body | Desired sail angle commanded by controller. Absolute value. Actual sail angle depends on how wind is blowing on sail|
 | `sailArea_m2`                  | m^2 |   n/a | the sail area of the vessel |
 |  `boatMass_kg`                   | kg |  n/a  | the boat mass in kg |
 |  `boatBeam_m`                   | kg |  n/a  | the boat beam in m. Only really applicable for a cat |
