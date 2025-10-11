@@ -100,7 +100,9 @@ Body frame :
 
 | Variable name                  | Units      | Description |
 |--------------------------------|------------|-------------|
-| `timeStep_sec`              | s          | Time step for control loop. |
+| `timeStep_s`              | s          | Time step for control loop. |
+| `timeStep_ms`              | ms          | Time step for control loop. |
+| `timeStep_us`              | us          | Time step for control loop. |
 
 
 ---
