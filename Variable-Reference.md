@@ -28,14 +28,14 @@ Body frame :
 
 | Variable name                | Units      | Perspective (Frame) | Description |
 |-------------------------------|------------|-------------|------------|
-| `rollAngle_deg`              | deg        | body, (helm looking forward along X) | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
-| `rollAngle_rad`              | rad        | body, (helm looking forward along X) | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
-| `rollAngleError_deg`         | deg        | body, (helm looking forward along X) | Error between ideal and actual heel. TargetRollAngle_deg - rollAngle_deg. |
-| `rollAngleError_rad`         | rad        | body, (helm looking forward along X) | Error between ideal and actual heel. TargetRollAngle_rad - rollAngle_rad|
-| `rollRate_deg_per_s`               | deg/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
-| `rollRate_rad_per_s`               | rad/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
-| `rollAccel_deg_per_s2`               | deg/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
-| `rollAccel_rad_per_s2`               | rad/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
+| `heelAngle_deg`              | deg        | body, (helm looking forward along X) | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
+| `heelAngle_rad`              | rad        | body, (helm looking forward along X) | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
+| `heelAngleError_deg`         | deg        | body, (helm looking forward along X) | Error between ideal and actual heel. TargetHeelAngle_deg - heelAngle_deg. |
+| `heelAngleError_rad`         | rad        | body, (helm looking forward along X) | Error between ideal and actual heel. TargetHeelAngle_rad - heelAngle_rad|
+| `heelRate_deg_per_s`               | deg/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
+| `heelRate_rad_per_s`               | rad/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
+| `heelAccel_deg_per_s2`               | deg/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
+| `heelAccel_rad_per_s2`               | rad/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
 | `yawAngle_deg`               | deg        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 deg. Heading East is 90 deg |
 | `yawAngle_rad`               | rad        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 rad. Heading East is pi/2 rad |
 | `yawRate_deg_per_s`                | deg/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
