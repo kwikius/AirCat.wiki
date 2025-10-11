@@ -80,7 +80,6 @@ Body frame :
 |  `boatMass_kg`                   | kg |  n/a  | the boat mass in kg |
 |  `boatBeam_m`                   | kg |  n/a  | the boat beam in m. Only really applicable for a cat |
 | `sailVerticalCofE_m`            | m |  body | the height of the sail center of effort relative to some nominal point the boat pivots around when heeling |
-| `boatRightingMoment_Nm`   |   N.m |  body | The boats righting moment at some small angle of heel | 
 ---
 
 ## Boat Motion Variables
@@ -90,8 +89,8 @@ Body frame :
 | `boatSpeed_m_per_s`              | m/s        | body | Boat speed relative to water . |
 | `boatAccelX_m_per_s2`            | m/s²       | body | Forward acceleration of the boat  X axis) . |
 | `boatAccelY_m_per_s2`            | m/s²       | body | Lateral acceleration (body frame Y). |
-| `rollOverturningMomentEstimate_Nm`  | Nm  | body | Estimated roll overturning moment acting on the boat around X axis |
-| `rollRightingMomentEstimate_Nm`     | Nm  | body | Estimated roll righting moment acting on the boat around X axis |
+| `rollOverturningMomentEstimate_Nm`  | N.m  | body | Estimated roll overturning moment acting on the boat around X axis |
+| `rollRightingMomentEstimate_Nm`     | N.m  | body | Estimated roll righting moment acting on the boat around X axis |
 | `rollMOI_kg_m2`                      | kg·m² | body | Roll moment of inertia of the boat (constant, from physical model). |
 
 ---
