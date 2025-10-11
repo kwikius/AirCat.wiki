@@ -29,9 +29,12 @@ Body frame :
 | Variable name                | Units      | Perspective (Frame) | Description |
 |-------------------------------|------------|-------------|------------|
 | `rollAngle_deg`              | deg        | body, (helm looking forward along X) | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
-| `rollRate_dps`               | deg/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
+| `rollAngle_rad`              | rad        | body, (helm looking forward along X) | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
+| `rollRate_deg_per_s`               | deg/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
+| `rollRate_rad_per_s`               | rad/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
 | `yawAngle_deg`               | deg        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 deg. Heading East is 90 deg |
-| `yawRate_dps`                | deg/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
+| `yawRate_deg_per_s`                | deg/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
+| `yawRate_rad_per_s`                | rad/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
 
 ---
 
