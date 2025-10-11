@@ -33,6 +33,7 @@ Body frame :
 | `rollRate_deg_per_s`               | deg/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
 | `rollRate_rad_per_s`               | rad/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
 | `yawAngle_deg`               | deg        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 deg. Heading East is 90 deg |
+| `yawAngle_rad`               | rad        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 rad. Heading East is pi/2 rad |
 | `yawRate_deg_per_s`                | deg/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
 | `yawRate_rad_per_s`                | rad/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
 
@@ -52,10 +53,10 @@ Body frame :
 | `apparentWindSpeed_m_per_s`        | m/s       | body | Apparent wind speed measured in plane of onboard anemometer, assumed to be in boats z axis. |
 | `apparentWindFromAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
 | `apparentWindFromAngle_rad`        | rad       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 rad is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
-| `apparentWindVelocityVector_m_per_s`| m/s |  body | apparent wind in 3d vector form |
-| `trueWindSpeed_m_per_s`            | m/s       | world | True wind speed estimate. |
-| `trueWindFromAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
-| `trueWindFromAngle_rad`            | rad       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
+| `apparentWindVector_m_per_s`| m/s |  body | apparent wind in 3d vector form |
+| `trueWindSpeedEstimate_m_per_s`            | m/s       | world | True wind speed estimate. |
+| `trueWindFromAngleEstimate_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
+| `trueWindFromAngleEstimate_rad`            | rad       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is pi/2 rad|
 | `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = boom to starboard. |
 | `sailAngle_rad`                | rad       | body | Estimated angle of sail relative to boat centerline. Positive = boom to starboard. |
 | `absSailAngle_deg`             | deg       | body | Absolute value of sailAngle_deg|
