@@ -58,9 +58,9 @@ Body frame :
 | `apparentWindFromAngle_deg`        | deg       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
 | `apparentWindFromAngle_rad`        | rad       | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 rad is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
 | `apparentWindVector_m_per_s`| m/s |  body | apparent wind in 3d vector form |
-| `trueWindSpeedEstimate_m_per_s`            | m/s       | world | True wind speed estimate. |
-| `trueWindFromAngleEstimate_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
-| `trueWindFromAngleEstimate_rad`            | rad       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is pi/2 rad|
+| `trueWindSpeed_m_per_s`            | m/s       | world | True wind speed estimate. |
+| `trueWindFromAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
+| `trueWindFromAngle_rad`            | rad       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is pi/2 rad|
 | `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = boom to starboard. |
 | `sailAngle_rad`                | rad       | body | Estimated angle of sail relative to boat centerline. Positive = boom to starboard. |
 | `absSailAngle_deg`             | deg       | body | Absolute value of sailAngle_deg|
@@ -91,8 +91,8 @@ Body frame :
 | `boatSpeed_m_per_s`              | m/s        | body | Boat speed relative to water . |
 | `boatAccelX_m_per_s2`            | m/s²       | body | Forward acceleration of the boat  X axis) . |
 | `boatAccelY_m_per_s2`            | m/s²       | body | Lateral acceleration (body frame Y). |
-| `heelOverturningMomentEstimate_Nm` | N.m  | body | Estimated heel overturning moment acting on the boat around X axis |
-| `heelRightingMomentEstimate_Nm`    | N.m  | body | Estimated heel righting moment acting on the boat around X axis |
+| `heelOverturningMoment_Nm` | N.m  | body | Estimated heel overturning moment acting on the boat around X axis |
+| `heelRightingMoment_Nm`    | N.m  | body | Estimated heel righting moment acting on the boat around X axis |
 | `heelMOI_kg_m2`                    | kg·m² | body | Roll moment of inertia of the boat (constant, from physical model). |
 
 ---
