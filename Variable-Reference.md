@@ -91,9 +91,9 @@ Body frame :
 | `boatSpeed_m_per_s`              | m/s        | body | Boat speed relative to water . |
 | `boatAccelX_m_per_s2`            | m/s²       | body | Forward acceleration of the boat  X axis) . |
 | `boatAccelY_m_per_s2`            | m/s²       | body | Lateral acceleration (body frame Y). |
-| `rollOverturningMomentEstimate_Nm`  | N.m  | body | Estimated roll overturning moment acting on the boat around X axis |
-| `rollRightingMomentEstimate_Nm`     | N.m  | body | Estimated roll righting moment acting on the boat around X axis |
-| `rollMOI_kg_m2`                      | kg·m² | body | Roll moment of inertia of the boat (constant, from physical model). |
+| `heelOverturningMomentEstimate_Nm` | N.m  | body | Estimated heel overturning moment acting on the boat around X axis |
+| `heelRightingMomentEstimate_Nm`    | N.m  | body | Estimated heel righting moment acting on the boat around X axis |
+| `heelMOI_kg_m2`                    | kg·m² | body | Roll moment of inertia of the boat (constant, from physical model). |
 
 ---
 
