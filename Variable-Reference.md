@@ -61,15 +61,15 @@ Body frame :
 | `trueWindSpeed_m_per_s`            | m/s       | world | True wind speed estimate. |
 | `trueWindFromAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
 | `trueWindFromAngle_rad`            | rad       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is pi/2 rad|
-| `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = sail filling on starboard tack, boom on Port side of centre. |
-| `sailAngle_rad`                | rad       | body | Estimated angle of sail relative to boat centerline. Positive = sail filling on starboard tack, boom on Port side of centre. |
+| `sailAngle_deg`                | deg       | body | Estimated angle of sail relative to boat centerline. Positive = sail filling on port tack, boom on stbd side of centre. |
+| `sailAngle_rad`                | rad       | body | Estimated angle of sail relative to boat centerline. Positive = sail filling on port tack, boom on stbd side of centre. |
 | `absSailAngle_deg`             | deg       | body | Absolute value of sailAngle_deg|
 | `absSailAngleMin_deg`             | deg       | body | constant. the minimum allowed absSailAngle_deg, always >= 0 deg|
 | `absSailAngleMin_rad`             | rad       | body | constant. the minimum allowed absSailAngle_deg, always >= 0 rad|
 | `absSailAngleMax_deg`             | deg       | body | constant. the maximum allowed absSailAngle_deg, always <= 90 deg|
 | `absSailAngleMax_rad`             | rad       | body | constant. the maximum allowed absSailAngle_deg, always <= pi/2 rad|
-| `sailAOA_deg`                  | deg       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
-| `sailAOA_rad`                  | rad       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
+| `sailAOA_deg`                  | deg       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from port side of boat|
+| `sailAOA_rad`                  | rad       | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from port side of boat|
 | `targetHeelAngle_deg`       | deg       | body | constant. The ideal angle of heel , if there is enough potential rollMoment from wind to 'fly a hull'|
 | `targetHeelAngle_rad`       | rad       | body | constant. The ideal angle of heel , if there is enough potential rollMoment from wind to 'fly a hull'|
 | `absTargetHeelAngle_deg`       | deg       | body |  The absolute value of targetHeelAngle_deg|
