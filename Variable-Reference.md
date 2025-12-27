@@ -23,6 +23,10 @@ Body frame :
 
 +Z = down (toward keel)
 
+Where epsilon is a small positive constant, 
+signed angles in radians are in range  -( pi - epsilon) rad to pi rads.
+signed angles in degrees are in range  -( 180- epsil on) deg to 180 deg.
+
 
 ## Core State Variables when requiring to represent physical quantities using floating point
 
@@ -32,14 +36,14 @@ Body frame :
 | `heelAngle_rad`              | rad signed       | body, (helm looking forward along X) | Boat roll angle around X. Positive = starboard hull down, negative = port hull down. |
 | `heelAngleError_deg`         | deg signed       | body, (helm looking forward along X) | Error between ideal and actual heel. TargetHeelAngle_deg - heelAngle_deg. |
 | `heelAngleError_rad`         | rad        | body, (helm looking forward along X) | Error between ideal and actual heel. TargetHeelAngle_rad - heelAngle_rad|
-| `heelRate_deg_per_s`               | deg/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
-| `heelRate_rad_per_s`               | rad/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
-| `heelAccel_deg_per_s2`               | deg/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
-| `heelAccel_rad_per_s2`               | rad/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
-| `yawAngle_deg`               | deg        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 deg. Heading East is 90 deg |
-| `yawAngle_rad`               | rad        | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 rad. Heading East is pi/2 rad |
-| `yawRate_deg_per_s`                | deg/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
-| `yawRate_rad_per_s`                | rad/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
+| `heelRate_deg_per_s`               | deg signed/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
+| `heelRate_rad_per_s`               | rad signed/s      | body, (helm looking forward along X )| Time derivative of roll angle around X. Positive = rolling toward starboard hull down. |
+| `heelAccel_deg_per_s2`               | deg signed/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
+| `heelAccel_rad_per_s2`               | rad signed/s2      | body, (helm looking forward along X )| rate of change of roll rate around X. Positive = increasing rollrate toward starboard hull down. |
+| `yawAngle_deg`               | deg signed       | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 deg. Heading East is 90 deg |
+| `yawAngle_rad`               | rad signed       | world, looking down Z axis | Boat yaw/heading angle relative to North. Heading north is 0 rad. Heading East is pi/2 rad |
+| `yawRate_deg_per_s`                | deg signed/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
+| `yawRate_rad_per_s`                | rad signed/s      | world, looking down Z axis| Yaw rate from gyro. Positive = turning to starboard. |
 
 ---
 
@@ -55,8 +59,8 @@ Body frame :
 | Variable name                   | Units   | Perspective (Frame)  | Description |
 |---------------------------------|---------|---------------|-------------|
 | `apparentWindSpeed_m_per_s`        | m/s    unsigned   | body | Apparent wind speed measured in plane of onboard anemometer, assumed to be in boats z axis. Always greater than equal to 0 m/s |
-| `apparentWindFromAngle_deg`        | deg signed -(180 - epsilon) deg to +180 deg      | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
-| `apparentWindFromAngle_rad`        | rad signed -(pi  -epsilon)  to +pi     | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 rad is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
+| `apparentWindFromAngle_deg`        | deg signed      | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 deg is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
+| `apparentWindFromAngle_rad`        | rad signed    | body | Apparent wind angle relative to boat centerline, measured in plane of wind vane, assumed to be in boats z axis. 0 rad is apparent wind blowing from directly ahead.  Positive = apparent wind from starboard(right) side |
 | `apparentWindVector_m_per_s`| m/s |  body | apparent wind in 3d vector form |
 | `trueWindSpeed_m_per_s`            | m/s       | world | True wind speed estimate. |
 | `trueWindFromAngle_deg`            | deg       | world | True wind angle estimate in world Z plane. 0 deg is from North, from East is 90 deg|
