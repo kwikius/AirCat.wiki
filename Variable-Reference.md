@@ -23,11 +23,7 @@ Body frame :
 
 +Z = down (toward keel)
 
-Where epsilon is a small positive constant
-
-signed angles in radians are in range  -( pi - epsilon) rad to pi rads.
-
-signed angles in degrees are in range  -( 180- epsil on) deg to 180 deg.
+Where epsilon is a small positive constant. signed angles in radians are in range  -( pi - epsilon) rad to pi rads. signed angles in degrees are in range  -( 180- epsil on) deg to 180 deg.
 
 
 ## Core State Variables when requiring to represent physical quantities using floating point
