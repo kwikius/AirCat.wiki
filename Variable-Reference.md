@@ -3,7 +3,7 @@
 This page defines the variables used in the **AirCat** project.  
 Each entry includes the **name**, **units**, and a short description.  
 All names follow **camelCase**, starting with lowercase, and suffixes indicate **units**.  
-angles are expressed in signed angles (usually in degrees when variables have a _deg suffix but ometimes in radians, where variables have a _rad suffix )
+angles are expressed in signed angles (usually in degrees when variables have a _deg suffix but ometimes in radians, where variables have a _rad suffix ) NOTE: When using typed quantities, the suffix is omitted.
 
 ## Conventions
 
