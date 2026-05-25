@@ -70,8 +70,8 @@ Where epsilon is a small positive constant. signed angles in radians are in rang
 | `absSailAngleMin_rad`             | rad unsigned      | body | constant. the minimum allowed absSailAngle_deg, always >= 0 rad|
 | `absSailAngleMax_deg`             | deg unsigned      | body | constant. the maximum allowed absSailAngle_deg, always <= 90 deg|
 | `absSailAngleMax_rad`             | rad unsigned      | body | constant. the maximum allowed absSailAngle_deg, always <= pi/2 rad|
-| `sailAOA_deg`                  | deg  signed     | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
-| `sailAOA_rad`                  | rad signed      | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat|
+| `sailAOA_deg`                  | deg  signed     | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat. causing heel to port (negative heel)|
+| `sailAOA_rad`                  | rad signed      | rig | Estimated angle of attack of sail relative to apparent wind. Positive = wind from starboard side of boat, causing heel to port (negative heel) |
 | `targetHeelAngle_deg`       | deg  signed     | body | constant. The ideal angle of heel , if there is enough potential rollMoment from wind to 'fly a hull'|
 | `targetHeelAngle_rad`       | rad signed      | body | constant. The ideal angle of heel , if there is enough potential rollMoment from wind to 'fly a hull'|
 | `absTargetHeelAngle_deg`       | deg unsigned      | body |  The absolute value of targetHeelAngle_deg|
