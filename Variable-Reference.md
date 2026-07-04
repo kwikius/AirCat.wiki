@@ -115,4 +115,4 @@ Where epsilon is a small positive constant. signed angles in radians are in rang
 - All angles are **signed** according to defined conventions.  
 - Commands (`*_Command`) are outputs from control algorithms.  
 - Measurements (`*_deg`, `*_mps`, `*_Nm`) come from sensors or estimators.  
-- Units are explicitly written in variable names to avoid ambiguity.  
+- When expressed as floats Units are explicitly written in variable names to avoid ambiguity.  When written using physical quantity types ( such as quan, pqs, mpusz_units), the units may be omitted.
